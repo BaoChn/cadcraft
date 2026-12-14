@@ -1,27 +1,27 @@
 {
   "format": "cadcraft-learn-v1",
-  "wasmSha256": "72f7c5638ebab0ac2e7546527001e9550936f426d5b234233daf3f782cebbf53",
-  "pageSha256": "fe779ad5a045ac3f65ac8bf03eb256973d134a75d6392628b8f36d132591a036",
+  "wasmSha256": "fc7a98e1afbb5053be6ec12ab55ad8c0cbd4105eb00a8c1e744cb9ecca5cd5b5",
+  "pageSha256": "917599c1b98ff848806f4defbbf0edf66e8e4e60dd0ffff9d8040e8040145f24",
   "parts": [
     {
-      "url": "https://v4.gh-proxy.org/https://raw.githubusercontent.com/baochn/cadcraft/main/outs/cadcraft01eiwHnuuJgFak.toml",
-      "raw": "https://raw.githubusercontent.com/baochn/cadcraft/main/outs/cadcraft01eiwHnuuJgFak.toml",
+      "url": "https://v4.gh-proxy.org/https://raw.githubusercontent.com/baochn/cadcraft/main/outs/cadcraft01MwbUMtCHKSEu.toml",
+      "raw": "https://raw.githubusercontent.com/baochn/cadcraft/main/outs/cadcraft01MwbUMtCHKSEu.toml",
       "size": 8388663,
-      "digest": "9NBjVmtPJFXxJLQVyC0AFmf45OStf9vq3DBJdHkfARE=",
+      "digest": "jip6o8jPwSolPNwGq8B8DDZGdUzvWzAxIojPOF0UPk4=",
       "start": 53
     },
     {
-      "url": "https://v4.gh-proxy.org/https://raw.githubusercontent.com/baochn/cadcraft/main/outs/cadcraft02zIbFuAwrhyfM.toml",
-      "raw": "https://raw.githubusercontent.com/baochn/cadcraft/main/outs/cadcraft02zIbFuAwrhyfM.toml",
+      "url": "https://v4.gh-proxy.org/https://raw.githubusercontent.com/baochn/cadcraft/main/outs/cadcraft02QgDEiXfyCdax.toml",
+      "raw": "https://raw.githubusercontent.com/baochn/cadcraft/main/outs/cadcraft02QgDEiXfyCdax.toml",
       "size": 8388663,
-      "digest": "bVK2MWSY2KP5owYiImJ/7NIpMkHHWLvgfMFHPjyIN/k=",
+      "digest": "yi2tTwq9lCOmywwxtifiAOmhNFrzVMFFCOcgJGnsFzg=",
       "start": 53
     },
     {
-      "url": "https://v4.gh-proxy.org/https://raw.githubusercontent.com/baochn/cadcraft/main/outs/cadcraft03xaegzBnPnahI.toml",
-      "raw": "https://raw.githubusercontent.com/baochn/cadcraft/main/outs/cadcraft03xaegzBnPnahI.toml",
-      "size": 6503543,
-      "digest": "KDBA5ari12hGMXd6oB9XGRXk5+Ys+lb9hqT4rhL/qws=",
+      "url": "https://v4.gh-proxy.org/https://raw.githubusercontent.com/baochn/cadcraft/main/outs/cadcraft03aOLzgFizLANB.toml",
+      "raw": "https://raw.githubusercontent.com/baochn/cadcraft/main/outs/cadcraft03aOLzgFizLANB.toml",
+      "size": 6520919,
+      "digest": "t+Yn6xAeL+KT6vy37GaiVdPSpsRiyey9NxZnfBO6SM0=",
       "start": 53
     }
   ]
